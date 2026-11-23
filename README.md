@@ -94,6 +94,7 @@ Nothing is required. Type a job title and press Start, or press Start with the f
 | Company type (`companyType`) | foreign-mnc, indian-mnc, mnc, corporate, startup, unicorn, govt-psu or others |
 | Posted by (`postedBy`) | company or consultant |
 | Number of jobs (`maxJobs`) | How many, newest first: 100 by default, 0 for every match (Naukri shows at most 15,000 a search) |
+| Only new jobs (`onlyNewJobs`) | On: a run again returns only jobs no earlier run of it delivered, so a schedule never gets or pays for a job twice. Off by default |
 | Full details (`includeDetails`) | Adds the description as text and HTML, job type, department, role, industry, education, applicants, the employer's website and apply link |
 | Leave out words (`excludeTerms`) | Drops jobs whose title has these words, such as senior or intern |
 | Job type (`employmentType`) | full-time, part-time, contract, intern or temporary. Internships come from Naukri's internship search; other types are read from each job's page, up to 300 a run |
