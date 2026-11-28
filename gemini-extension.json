@@ -1,0 +1,21 @@
+{
+  "name": "naukri-jobs-search",
+  "version": "1.0.0",
+  "description": "Search every job on naukri.com by keyword, city, experience and pay in lakhs. Get salary, key skills, company rating and apply links. No login needed.",
+  "mcpServers": {
+    "naukri-jobs-search": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
