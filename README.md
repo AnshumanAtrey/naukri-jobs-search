@@ -1,20 +1,64 @@
 # Naukri Jobs Scraper & API - Salary, Experience, Last 24 Hours
 
-[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/naukri-jobs-search) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Naukri%20Jobs&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fnaukri-jobs-search) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/naukri-jobs-search?fpr=free-access) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Naukri%20Jobs&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fnaukri-jobs-search) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
-This repo is the public home of the [Naukri Jobs Scraper & API - Salary, Experience, Last 24 Hours](https://apify.com/anshumanatrey/naukri-jobs-search) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
-In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/naukri-jobs-search` (asks for your Apify API token).
+This repo is the public home of the [Naukri Jobs Scraper & API - Salary, Experience, Last 24 Hours](https://apify.com/anshumanatrey/naukri-jobs-search?fpr=free-access) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/naukri-jobs-search` (asks for your Apify API token). Links to apify.com on this page carry a referral code that credits the author.
 
 Naukri jobs scraper and API: search naukri.com, India's largest job board, live by job title, city, years of experience, pay in lakhs, remote or hybrid work and posting date, and get each job's title, company, places, experience asked, salary, key skills, company rating, posting date and link, newest first, internships and walk-in jobs included. Turn on full details for the description, job type, department, role, industry, education and applicants so far.
 
-Use it as a Naukri API with no login and no API key, a naukri.com job scraper or a daily India job feed from the Apify Console, the Apify API, Python, JavaScript, n8n, Make or an AI agent, and export JSON, CSV or Excel. Every row's title holds the words you typed, Bangalore finds Bengaluru jobs, and a pasted Naukri search link keeps its filters. Available as an [Apify Actor](https://apify.com/anshumanatrey/naukri-jobs-search). $0.000017 per job, $0.000037 with full details, $0.0025 per run start at the default memory.
+Use it as a Naukri API with no login and no API key, a naukri.com job scraper or a daily India job feed from the Apify Console, the Apify API, Python, JavaScript, n8n, Make or an AI agent, and export JSON, CSV or Excel. Every row's title holds the words you typed, Bangalore finds Bengaluru jobs, and a pasted Naukri search link keeps its filters. Available as an [Apify Actor](https://apify.com/anshumanatrey/naukri-jobs-search?fpr=free-access). $0.000017 per job, $0.000037 with full details, $0.0025 per run start at the default memory.
 
-**Use it from an AI assistant:**
+**⚡ Start in 60 seconds**
 
-- **Claude** (claude.ai and the desktop app): [Add Naukri Jobs to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Naukri%20Jobs&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fnaukri-jobs-search), click Continue, sign in to Apify, Allow, and ask in plain words.
-- **Claude Code:** `claude mcp add --transport http naukri-jobs-search "https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search"`, then run `/mcp` to sign in to Apify.
-- **Codex:** `codex mcp add naukri-jobs-search --url "https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search"`, then `codex mcp login naukri-jobs-search`.
-- **Any other MCP client:** `https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search`, signed in with Apify or an `Authorization: Bearer <APIFY_TOKEN>` header.
+**[1] → Get a free Apify account:** [Create account](https://apify.com/anshumanatrey/naukri-jobs-search?fpr=free-access) (referral link: it credits this actor's author and costs you nothing). $5 of free usage every month, no card. That covers about 119,000 jobs in runs of 100.
+
+**[2] → Connect it to your AI**, signed in with that same Apify account.
+
+One click:
+
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Naukri%20Jobs&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fnaukri-jobs-search) [![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=naukri-jobs-search&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9uYXVrcmktam9icy1zZWFyY2gifQ%3D%3D) [![Add to LM Studio](https://img.shields.io/badge/Add_to-LM_Studio-4338CA?style=for-the-badge&logo=lmstudio&logoColor=white)](https://lmstudio.ai/install-mcp?name=naukri-jobs-search&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9uYXVrcmktam9icy1zZWFyY2gifQ%3D%3D) [![Add to Kiro](https://img.shields.io/badge/Add_to-Kiro-7C3AED?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTEyIDIuNWE3LjUgNy41IDAgMCAwLTcuNSA3LjV2MTAuNmwyLjUtMS42IDIuNSAxLjYgMi41LTEuNiAyLjUgMS42IDIuNS0xLjYgMi41IDEuNlYxMEE3LjUgNy41IDAgMCAwIDEyIDIuNXpNOS4zIDExLjVhMS4zIDEuMyAwIDEgMSAwLTIuNiAxLjMgMS4zIDAgMCAxIDAgMi42em01LjQgMGExLjMgMS4zIDAgMSAxIDAtMi42IDEuMyAxLjMgMCAwIDEgMCAyLjZ6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://kiro.dev/launch/mcp/add?name=naukri-jobs-search&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fnaukri-jobs-search%22%7D)
+
+One command:
+
+- ![Claude Code](https://img.shields.io/badge/Claude_Code-1_command-1F1A17?style=for-the-badge&logo=claude&logoColor=D97757) `/plugin install naukri-jobs-search --marketplace AnshumanAtrey/naukri-jobs-search` (the tool plus a skill with the plan below), or `claude mcp add --transport http naukri-jobs-search "https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search"`; then run `/mcp` to sign in
+- ![Codex](https://img.shields.io/badge/Codex-1_command-111111?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTQgNmw2IDYtNiA2IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPHBhdGggZD0iTTEyLjUgMThoNy41IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B&logoColor=white) `codex mcp add naukri-jobs-search --url "https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search"`, then `codex mcp login naukri-jobs-search`
+- ![VS Code](https://img.shields.io/badge/VS_Code-1_command-0078D4?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTE3LjUgMi41IDkgMTAuMyA0LjcgNyAzIDcuOXY4LjJsMS43LjlMOSAxMy43bDguNSA3LjggMy41LTEuN1Y0LjJ6TTUgMTQuOVY5LjFsMyAyLjl6bTEyLjMgMS44TDEyIDEybDUuMy00Ljd6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D&logoColor=white) `code --add-mcp '{"name":"naukri-jobs-search","type":"http","url":"https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search"}'`, then start it from MCP: List Servers and sign in
+- ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-1_command-1A56DB?style=for-the-badge&logo=googlegemini&logoColor=white) `gemini extensions install https://github.com/AnshumanAtrey/naukri-jobs-search`
+
+By hand:
+
+- **Claude**, if the button opens Connectors without a form: Add → Add custom connector → paste the URL below → Add → sign in to Apify
+- ![ChatGPT](https://img.shields.io/badge/Add_to-ChatGPT-0F0F0F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTQgNS41QTIuNSAyLjUgMCAwIDEgNi41IDNoMTFBMi41IDIuNSAwIDAgMSAyMCA1LjV2OGEyLjUgMi41IDAgMCAxLTIuNSAyLjVIMTBsLTUgNHYtNC4yQTIuNSAyLjUgMCAwIDEgNCAxMy41eiIgZmlsbD0id2hpdGUiLz48L3N2Zz4%3D&logoColor=white) Plugins → Add → Add custom MCP server → paste the URL below, OAuth → tick "I understand" → Create as a plugin → sign in to Apify (a work account may need its admin to allow custom servers)
+- ![Perplexity](https://img.shields.io/badge/Add_to-Perplexity-1A7F8E?style=for-the-badge&logo=perplexity&logoColor=white) Computer → Plugins → Add custom → Import plugin from GitHub → paste `https://github.com/AnshumanAtrey/naukri-jobs-search` → sign in to Apify
+- **Any other AI app:** add a remote MCP server with `https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search`
+- **Apify AI or Apify's MCP server:** ask for `anshumanatrey/naukri-jobs-search` by its ID
+
+**[3] → Paste this prompt** and attach your resume:
+
+```text
+Find me jobs on Naukri with Naukri Jobs (anshumanatrey/naukri-jobs-search).
+1. Read my resume closely. Write out the job titles I fit, 5 to 10 search terms (titles and their synonyms), the cities or countries I want, remote or onsite, and full-time, part-time or contract. Ask about anything unclear, then wait for my OK.
+2. After my OK, run ONE search with all the terms together, posted in the last 30 days, up to 100 jobs. No test runs, no repeats.
+3. Fetch every job the run returns, not just the first page, and show them all: I pay for each one. Rank them by fit with my resume, best first: title, company, location, remote or onsite, salary if listed, date posted, apply link, and one line on why it fits.
+```
+
+Pay per event: $0.017 per 1,000 jobs, or $0.037 per 1,000 with full details, plus $0.0025 per run at the default 512 MB.
+
+✅ The title matches what you typed · ✅ Several titles and places in one run · ✅ Repost detection on every row · ✅ Clean, flat rows
+
+| Actor | Users, 30 days | Per job | Start fee | Input |
+|---|---|---|---|---|
+| valig/naukri-jobs-scraper | 2,799 | $0.0004, every row with details | $0.001 | One keyword and one location, Naukri's filters as codes |
+| muhammetakkurtt/naukri-job-scraper | 1,133 | $0.0015, $0.003 detailed | $0.001 | One keyword or a search URL, every Naukri filter as ids, NaukriGulf too |
+| blackfalcondata/naukri-jobs-feed | 736 | $0.00039 | $0.001 | Keywords, filters, incremental mode, notifications |
+| memo23/naukri-scraper | 242 | $0.0008, +$0.001 extra data | $0.001 | Keywords or start URLs, NaukriGulf too, employer emails |
+| getascraper/india-job-inventory-feed | 215 | $0.00199 | $0.00005 | 12 Indian job boards in one feed |
+| This actor | new | $0.000017, $0.000037 with details | $0.0025 per GB | Titles, places and Naukri's filters, live |
+
+[Full comparison of 9 actors, and where others are cheaper ↓](#how-does-the-price-compare-with-other-naukri-scrapers)
+
+🛠 Something off? [Open an issue](https://apify.com/anshumanatrey/naukri-jobs-search/issues/open?fpr=free-access) → we reply within hours.
 
 ## What does it do?
 
@@ -291,20 +335,20 @@ Built and maintained by **Anshuman Atrey** ([@AnshumanAtrey](https://github.com/
 
 | Actor | What it searches |
 |---|---|
-| [Greenhouse Jobs Scraper](https://apify.com/anshumanatrey/greenhouse-jobs-search) | Jobs from every company on Greenhouse, searched live |
-| [Lever Jobs Scraper](https://apify.com/anshumanatrey/lever-jobs-search) | Jobs from 2,300+ companies on Lever (jobs.lever.co), searched live |
-| [Workday Jobs Scraper](https://apify.com/anshumanatrey/workday-job-search) | Jobs from every company on Workday (myworkdayjobs.com), searched live |
-| [Ashby Jobs Scraper](https://apify.com/anshumanatrey/ashby-jobs-search) | Jobs from every company on Ashby (jobs.ashbyhq.com), searched live |
-| [SmartRecruiters Jobs Scraper](https://apify.com/anshumanatrey/smartrecruiters-jobs-search) | Jobs from 2,900+ companies on SmartRecruiters, searched live |
-| [Workable Jobs Scraper](https://apify.com/anshumanatrey/workable-job-search) | Jobs from every company on Workable, in one search |
-| [Cornerstone Jobs Scraper](https://apify.com/anshumanatrey/cornerstone-jobs-search) | Jobs from every company on Cornerstone (csod.com), searched live |
-| [Deel Jobs Scraper](https://apify.com/anshumanatrey/deel-jobs-search) | Jobs from every company on Deel ATS (jobs.deel.com), with pay |
+| [Greenhouse Jobs Scraper](https://apify.com/anshumanatrey/greenhouse-jobs-search?fpr=free-access) | Jobs from every company on Greenhouse, searched live |
+| [Lever Jobs Scraper](https://apify.com/anshumanatrey/lever-jobs-search?fpr=free-access) | Jobs from 2,300+ companies on Lever (jobs.lever.co), searched live |
+| [Workday Jobs Scraper](https://apify.com/anshumanatrey/workday-job-search?fpr=free-access) | Jobs from every company on Workday (myworkdayjobs.com), searched live |
+| [Ashby Jobs Scraper](https://apify.com/anshumanatrey/ashby-jobs-search?fpr=free-access) | Jobs from every company on Ashby (jobs.ashbyhq.com), searched live |
+| [SmartRecruiters Jobs Scraper](https://apify.com/anshumanatrey/smartrecruiters-jobs-search?fpr=free-access) | Jobs from 2,900+ companies on SmartRecruiters, searched live |
+| [Workable Jobs Scraper](https://apify.com/anshumanatrey/workable-job-search?fpr=free-access) | Jobs from every company on Workable, in one search |
+| [Cornerstone Jobs Scraper](https://apify.com/anshumanatrey/cornerstone-jobs-search?fpr=free-access) | Jobs from every company on Cornerstone (csod.com), searched live |
+| [Deel Jobs Scraper](https://apify.com/anshumanatrey/deel-jobs-search?fpr=free-access) | Jobs from every company on Deel ATS (jobs.deel.com), with pay |
 
-For the people behind a company: [LinkedIn Profile Finder](https://apify.com/anshumanatrey/linkedin-harvester) turns an email into a public LinkedIn profile.
+For the people behind a company: [LinkedIn Profile Finder](https://apify.com/anshumanatrey/linkedin-harvester?fpr=free-access) turns an email into a public LinkedIn profile.
 
 ## Documentation
 
-- Apify Store: https://apify.com/anshumanatrey/naukri-jobs-search
+- Apify Store: https://apify.com/anshumanatrey/naukri-jobs-search?fpr=free-access
 - GitHub: https://github.com/AnshumanAtrey/naukri-jobs-search (docs, API and MCP examples, issues)
 
 ## Last updated

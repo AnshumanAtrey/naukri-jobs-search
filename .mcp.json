@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "naukri-jobs-search": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search"
+    }
+  }
+}
