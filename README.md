@@ -146,7 +146,7 @@ Nothing is required. Type a job title and press Start, or press Start with the f
 | Wider match (`searchDescriptions`) | Every job Naukri's own search finds for your words, also in its skills or text |
 | Only these companies (`companies`) | Company names as Naukri writes them (Infosys, Accenture), a company page link, or a `companySlug` |
 | Job links to check (`jobUrls`) | Naukri job links or 12-digit job IDs, to check whether they are still open, instead of searching |
-| Connection (`proxyConfiguration`) | Off by default. Turn on Apify Proxy only when a run says Naukri refused its address |
+| Connection (`proxyConfiguration`) | Leave it as it is: the run goes through Apify Proxy and takes a fresh address by itself when Naukri refuses one. Set a proxy only to use your own |
 
 Example input:
 
@@ -257,7 +257,7 @@ Running Naukri Jobs Scraper once a day keeps a job feed fresh: set Posted in the
 
 ### What happens if Naukri refuses the run?
 
-Naukri limits how much one address may ask for: in tests on 2026-11-08 an address answered several hundred calls in a few minutes, then got "recaptcha required" for minutes to hours: one address's job pages stayed refused for more than seven hours while its searches answered. A run of 100 jobs makes 2 to 24 calls, plus one per job with details, so a run rarely meets the limit: 11 runs on Apify's addresses on 2026-11-08 made 241 calls, 130 of them for job details, and none was refused. Runs on Apify share addresses, though. Naukri Jobs Scraper then tries again, keeps every job it read, says so in its message and `OUTPUT`, and saves jobs without details when only the details were refused. To move a run to fresh addresses, turn on Apify Proxy in Connection (`proxyConfiguration`).
+Naukri Jobs Scraper reads Naukri with a browser's own connection through Apify Proxy, and takes a fresh address by itself when one is refused or gets no answer, at no extra cost to you. Naukri limits how much one address may ask for: in tests on 2026-11-08 an address answered several hundred calls in a few minutes, then got "recaptcha required" for minutes to hours. A run of 100 jobs makes 2 to 24 calls, plus one per job with details, so a run rarely meets the limit: on 2026-12-30, 1,000 jobs with full details and the 35 search pages they came from met no refusal. If every address is refused, the run keeps every job it read, says so in its message and `OUTPUT`, and saves jobs without details when only the details were refused.
 
 ### How do I get every job of one company?
 
@@ -320,7 +320,7 @@ Naukri Jobs Scraper reads public job postings, the pages any visitor sees withou
 - Naukri's list gives an internship no posting date, so its `postedAt` is the day it was first listed (from its ID). Naukri orders internships by a later repost date it does not show, so a reposted internship can rank lower here than on Naukri (2 of Naukri's 20 newest marketing internships on 2026-11-08). Full details carry the real date.
 - Job type is on the job's own page only, except internships, which Naukri marks in its list. Picking full-time, part-time, contract or temporary opens each job whose title matches, up to 300 a run.
 - Company type and who posted a job are Naukri's own filters; the list does not show them, so they are not checked again here (who posted it comes with full details).
-- Naukri limits each address; a refused run keeps what it read and says so (see above). Full details make one call per job, so large runs with details meet the limit sooner.
+- Naukri limits each address. A run takes fresh ones by itself, and one refused everywhere keeps what it read and says so (see above). Full details make one call per job, so very large runs with details meet the limit first.
 - Pay is shown on about half to two thirds of jobs; the rest say "Not disclosed".
 - A job that states no experience is left out once you type an Experience (`experienceYears`). On Naukri that is every internship: its list states none (32 of 32 internships on 2026-11-08, against every one of 3,987 other jobs stating a range), so leave Experience empty when you pick intern in Job type (`employmentType`).
 - A place abroad that Naukri writes without its country (Dubai, London) has no country in the row: India leaves it out, and the country's name does not find it, so type the city. A part of a city that is not on Naukri's city list (Powai, Koramangala) has no state either, so a search for its state leaves the job out unless the job also names its city; a search for the place itself finds it.

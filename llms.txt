@@ -59,7 +59,7 @@ Source: https://github.com/AnshumanAtrey/naukri-jobs-search
 - Wider match (searchDescriptions): every job Naukri's search finds for the words, also in skills or text.
 - Only these companies (companies): company names as Naukri writes them, or a company page link.
 - Job links to check (jobUrls): Naukri job links or 12-digit job IDs.
-- Connection (proxyConfiguration): off by default; Apify Proxy when a run says Naukri refused its address.
+- Connection (proxyConfiguration): leave it as it is; the run goes through Apify Proxy and takes a fresh address by itself when Naukri refuses one. Set it only to use your own proxy.
 
 ## Pricing
 
